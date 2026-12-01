@@ -36,6 +36,8 @@ li { margin: 4px 0; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 24px 0; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
 .card strong { display: block; margin-bottom: 4px; }
+a.pill { text-decoration: none; margin: 4px; }
+.pill.soon { background: transparent; border: 1px solid var(--red); color: inherit; }
 .pill { display: inline-block; background: var(--red); color: #fff; padding: 8px 16px; border-radius: 999px; font-weight: 600; }
 footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; padding-bottom: 40px; color: var(--muted); font-size: 14px; }
 footer a { color: var(--muted); margin-right: 14px; }

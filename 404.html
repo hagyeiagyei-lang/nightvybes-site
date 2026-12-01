@@ -37,7 +37,7 @@
 (function () {
   var URL_ = 'https://crrvsgcddiqscrworkpe.supabase.co';
   var KEY = 'sb_publishable_t4PkniSUkrmJkPYoshCGUw_y3fXVAIQ';
-  var GET_APP = '/'; // replace with the App Store link once Night Vybes is live
+  var GET_APP = /iPhone|iPad|iPod/.test(navigator.userAgent) ? '/' : 'https://play.google.com/store/apps/details?id=com.nightvybes.android'; // App Store link goes here once the iPhone app is live
   var m = location.pathname.match(/^\/(v|p|i)\/([^\/?#]+)/i);
   if (!m) return;
   var kind = m[1].toLowerCase(), id = decodeURIComponent(m[2]);
